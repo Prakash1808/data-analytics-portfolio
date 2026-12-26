@@ -20,8 +20,6 @@ The dashboard provides business insights through KPIs, interactive visualization
 
 ### 1. Executive Sales Overview
 
-![Executive Sales Overview](images/executive-sales-overview.png)
-
 **Key Metrics:**
 - Total Orders: 99.44K
 - Delivered Orders: 96.48K
@@ -38,7 +36,6 @@ The dashboard provides business insights through KPIs, interactive visualization
 
 ### 2. Delivery & Seller Performance
 
-![Delivery and Seller Performance](images/delivery-seller-performance.png)
 
 **Key Metrics:**
 - Delivered Orders: 96.48K
@@ -56,7 +53,6 @@ The dashboard provides business insights through KPIs, interactive visualization
 
 ### 3. Product, Payment & Customer Experience
 
-![Product, Payment and Customer Experience](images/product-payment-customer-experience.png)
 
 **Key Metrics:**
 - Merchandise Value: 13.59M
