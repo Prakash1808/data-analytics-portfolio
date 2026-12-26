@@ -1,5 +1,5 @@
 
-# Olist E-Commerce Business Analysis Dashboard | Power BI
+# Olist E-Commerce Analytics Dashboard | Power BI
 
 ## Project Overview
 
